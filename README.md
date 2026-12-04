@@ -4,7 +4,7 @@
 
 ## 👤 Авторство и контакты
 
-* **Порт на Linux:** [Spex121](https://github.com/Spex121)
+* **Порт на Linux:** [Spex121](https://github.com/Spex121) & [SokolNoLegit](https://github.com/sokol-nolegit)
 
 * **Вопросы по утилите и её работе оригинальному автору:** `sokolnolegit@gmail.com`
 
